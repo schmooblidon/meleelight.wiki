@@ -3,7 +3,8 @@ Checklist for v2.0 - Estimated March release:
 - Falco sounds + polish
 - Netplay integration
 - Gamepad prompt on start screen
-- Scrollable UI for stages
+- Scrollable UI for gamepad preset selection
+- Scrollable UI for custom stage selection
 - Falco target dev records and medal times
 - Create 10 new stages with new system
 - Turn past 10 into a selectable legacy option
