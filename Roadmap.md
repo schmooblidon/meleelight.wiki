@@ -15,6 +15,8 @@ Checklist for v2.0 - Estimated March release:
 - At least 2 new stage backgrounds
 - Music for new stages
 - Falco AI
+- Low percent throws done properly
+- Adaptive hurtboxes for certain actions (crouch, ledgegrab, downwait)
 - Trailer
 
 Beyond v2.0
