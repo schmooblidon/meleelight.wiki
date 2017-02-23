@@ -1,6 +1,7 @@
 Checklist for v2.0 - Estimated March release:
 
-- Falco sounds + polish
+- Falco polish
+- Hitbox staling and knockback stacking
 - Netplay integration
 - Gamepad prompt on start screen
 - Scrollable UI for gamepad preset selection
