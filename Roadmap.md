@@ -1,0 +1,27 @@
+Checklist for v2.0 - Estimated March release:
+
+- Falco sounds + polish
+- Netplay integration
+- Gamepad prompt on start screen
+- Scrollable UI for stages
+- Falco target dev records and medal times
+- Create 10 new stages with new system
+- Turn past 10 into a selectable legacy option
+- Allow custom versus stages
+- Darkness hit effect
+- Make background stage lines/polygons only draw once
+- At least 2 new stage backgrounds
+- Music for new stages
+- Trailer
+
+Beyond v2.0
+
+- Hitbox overhaul
+- Experiment with more detailed character models
+- WebGL
+- Experiment with camera movement
+- Realtime leaderboard for target stages
+- Ghost for target stages
+- Experiment with stage graphics
+- New characters: Sheik + Falcon. Potentially Samus + Doc
+- Berserker
