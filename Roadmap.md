@@ -12,6 +12,7 @@ Checklist for v2.0 - Estimated March release:
 - Make background stage lines/polygons only draw once
 - At least 2 new stage backgrounds
 - Music for new stages
+- Falco AI
 - Trailer
 
 Beyond v2.0
