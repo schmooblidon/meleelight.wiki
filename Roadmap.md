@@ -17,6 +17,8 @@ Checklist for v2.0 - Estimated March release:
 - Falco AI
 - Low percent throws done properly
 - Adaptive hurtboxes for certain actions (crouch, ledgegrab, downwait)
+- Remove deep copy from vfx
+- Fix missing throw frames
 - Trailer
 
 Beyond v2.0
